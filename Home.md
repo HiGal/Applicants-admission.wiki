@@ -1,13 +1,13 @@
-Applicants Admission - Documentation
-====================================
+Applicants Admission - Usage
+============================
 
-# Access the app
+## Access the app
 
 Application is hosted on Heroku and available on the following site:
 
 <https://applicants-admission.herokuapp.com/>
 
-# Log in
+## Log in
 
 Try one of these credentials:
 
