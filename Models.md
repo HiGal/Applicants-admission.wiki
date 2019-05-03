@@ -31,3 +31,26 @@ def verify(self) -> bool
 
 ### Return value `bool`
 `True` if successfully authorized, `False` otherwise
+
+
+## `register`
+
+Register the new user.
+
+### Syntax
+```python
+def register(self, username: str, password: str, name: str, sname: str, email: str, bdate: str)
+```
+
+### Parameters
+`username: str` - Username
+
+`password: str` - Password
+
+`name: str` - Name (first name)
+
+`sname: str` - Surname (last name)
+
+`email: str` - Email
+
+`bdate: str` - Birth date in format `yyyy-mm-dd`
