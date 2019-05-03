@@ -6,11 +6,28 @@ The model defines the User
 
 Create the new User.
 
+Arguments are not needed for registration.
+
 ### Syntax
 ```python
 def __init__(self, username: str = None, password: str = None)
 ```
 ### Parameters
-`username` - Username
+`username: str` - Username
 
-`password` - Password
+`password: str` - Password
+
+
+## `verify`
+
+Authorize the user.
+
+Credentials should be set before verifying.
+
+### Syntax
+```python
+def verify(self) -> bool
+```
+
+### Return value `bool`
+`True` if successfully authorized, `False` otherwise
